@@ -27,9 +27,11 @@ The file `main.py` takes the following command line arguments:
 # -n, --new-keypair-name
 # -p, --public-key
 # -r, --private-key
+# -s, --symmetric-key (the symmetric key used for encryption/decryption)
+# -i, --signature
 
 # Command line usage (with short command names):
 # main.py -g [-n keypair_name]
 # main.py -e -m message_file -p some_public_key -r some_private_key
-# main.py -d -m message_file -p some_public_key -r some_private_key
+# main.py -d -m message_file -p some_public_key -r some_private_key -s symmetric_key -i signature
 # If keypair_name is omitted, use a default name```
